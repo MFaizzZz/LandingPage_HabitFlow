@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabitFlow - Bangun Kebiasaan Baik Setiap Hari</title>
+  <meta name="description" content="HabitFlow membantu anak membangun kebiasaan harian dan orang tua memantau progres dengan hangat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="HabitFlow">
+        <span class="brand-mark">&#10003;</span>
+        <span>HabitFlow</span>
+      </a>
+      <div class="nav-links">
+        <a href="#fitur">Fitur</a>
+        <a href="#preview">Preview</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#orangtua">Orang Tua</a>
+        <a class="nav-cta" href="#download">Download</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow">App habit anak dan orang tua</span>
+          <h1>Bangun kebiasaan baik setiap hari.</h1>
+          <p>HabitFlow membantu anak melihat target harian, streak, statistik, dan pesan motivasi dari orang tua dalam tampilan yang bersih seperti aplikasi mobile sungguhan.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#download">Mulai Sekarang</a>
+            <a class="button secondary" href="#preview">Lihat Tampilan</a>
+          </div>
+        </div>
+
+        <div class="hero-mockups" id="preview" aria-label="Preview aplikasi HabitFlow">
+          <article class="phone">
+            <div class="status"><span>10:48</span><span>&#9632; &#9632; &#9632;</span></div>
+            <div class="app-head">
+              <div class="date">6 Mei 2026</div>
+              <h2 class="app-title">HabitFlow</h2>
+            </div>
+            <div class="app-body">
+              <div class="calendar-strip">
+                <div class="day">Kam<strong>30</strong></div>
+                <div class="day">Jum<strong>1</strong></div>
+                <div class="day">Sab<strong>2</strong></div>
+                <div class="day">Min<strong>3</strong></div>
+                <div class="day">Sen<strong>4</strong></div>
+                <div class="day active">Rab<strong>6</strong></div>
+              </div>
+              <div class="chips">
+                <span class="chip active">All</span>
+                <span class="chip">Produktivitas</span>
+                <span class="chip">Kesehatan</span>
+              </div>
+              <div class="card progress-card">
+                <div class="ring"><span>50%</span></div>
+                <div>
+                  <div class="progress-title">Progress Hari Ini</div>
+                  <div class="progress-sub">2 dari 4 habit selesai</div>
+                  <div class="progress-sub" style="color:var(--green-dark)">&#128293; 4 hari berturut-turut</div>
+                </div>
+              </div>
+              <p class="section-label">BELUM SELESAI 4</p>
+              <div class="habit">
+                <div class="habit-icon">&#128218;</div>
+                <div>
+                  <h3>ngoding</h3>
+                  <span class="tag">Belajar</span>
+                </div>
+                <div class="check"></div>
+              </div>
+              <div class="habit orange">
+                <div class="habit-icon">&#127939;</div>
+                <div>
+                  <h3>Olahraga</h3>
+                  <span class="tag">Olahraga</span>
+                </div>
+                <div class="check done">&#10003;</div>
+              </div>
+              <div class="fab">+</div>
+              <div class="bottom-nav">
+                <div class="nav-item active"><span class="nav-icon">&#9635;</span><span>Hari Ini</span></div>
+                <div class="nav-item"><span class="nav-icon">&#9637;</span><span>Statistik</span></div>
+                <div class="nav-item"><span class="nav-icon">&#9679;</span><span>Akun</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="phone small stats-screen">
+            <div class="status"><span>19:03</span><span>&#9632; &#9632; &#9632;</span></div>
+            <div class="app-head">
+              <h2 class="app-title" style="color:var(--leaf)">Statistik</h2>
+              <p style="margin:46px 0 0;color:rgba(255,255,255,.66);font-weight:600">Pantau Perkembanganmu</p>
+              <h2 class="app-title" style="margin-top:10px">Statistik</h2>
+            </div>
+            <div class="app-body">
+              <div class="segmented">
+                <button class="active">Mingguan</button>
+                <button>Bulanan</button>
+              </div>
+              <div class="stat-grid">
+                <div class="card mini-stat">
+                  <div class="emoji">&#128293;</div>
+                  <strong>4</strong>
+                  <p>Streak Hari</p>
+                </div>
+                <div class="card mini-stat blue">
+                  <div class="emoji">&#10003;</div>
+                  <strong>8</strong>
+                  <p>Total Selesai</p>
+                </div>
+              </div>
+              <div class="card chart-card">
+                <div class="chart-title"><span>7 Hari Terakhir</span><span>avg 1.1/hari</span></div>
+                <div class="bar-chart">
+                  <div class="bar" style="height:24%"></div>
+                  <div class="bar" style="height:42%"></div>
+                  <div class="bar" style="height:36%"></div>
+                  <div class="bar" style="height:62%"></div>
+                  <div class="bar" style="height:52%"></div>
+                  <div class="bar" style="height:76%"></div>
+                  <div class="bar active"></div>
+                </div>
+              </div>
+              <div class="bottom-nav">
+                <div class="nav-item"><span class="nav-icon">&#9635;</span><span>Hari Ini</span></div>
+                <div class="nav-item active"><span class="nav-icon">&#9637;</span><span>Statistik</span></div>
+                <div class="nav-item"><span class="nav-icon">&#9679;</span><span>Akun</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="fitur">
+        <div class="section-head">
+          <h2>UI yang terasa sama seperti aplikasinya.</h2>
+          <p>Website ini sekarang membawa bahasa visual dari APK: hijau gelap, kartu putih, panel cream, badge lembut, dan navigasi bawah khas mobile.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature is-active" tabindex="0" role="button" aria-pressed="true">
+            <div class="feature-icon">&#128197;</div>
+            <h3>Habit Harian</h3>
+            <p>Daftar kebiasaan, filter kategori, checklist, dan tombol tambah dibuat seperti tampilan dashboard anak.</p>
+          </article>
+          <article class="feature" tabindex="0" role="button" aria-pressed="false">
+            <div class="feature-icon">&#128202;</div>
+            <h3>Statistik Rapi</h3>
+            <p>Kartu streak, total selesai, progres hari ini, dan grafik mingguan mudah dipindai dalam satu layar.</p>
+          </article>
+          <article class="feature" tabindex="0" role="button" aria-pressed="false">
+            <div class="feature-icon">&#128140;</div>
+            <h3>Pesan Motivasi</h3>
+            <p>Orang tua dapat mengirim semangat singkat lewat bubble dan preset pesan yang ramah untuk anak.</p>
+          </article>
+          <article class="feature" tabindex="0" role="button" aria-pressed="false">
+            <div class="feature-icon">&#128101;</div>
+            <h3>Terhubung</h3>
+            <p>Dashboard anak dan orang tua terasa satu ekosistem, bukan dua tampilan yang terpisah jauh.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="orangtua">
+        <div class="parent-panel">
+          <div>
+            <span class="eyebrow">Dashboard Orang Tua</span>
+            <h2>Pantau progres anak dengan tampilan yang hangat.</h2>
+            <p>Bagian orang tua memakai ringkasan anak terhubung, habit hari ini, heatmap, dan panel kirim pesan. Semua dibuat konsisten dengan screenshot yang kamu kirim.</p>
+            <a class="button primary" href="#download">Coba HabitFlow</a>
+          </div>
+          <div class="parent-preview">
+            <div class="parent-top">
+              <div style="color:rgba(255,255,255,.72);font-size:13px;font-weight:600">Selamat Pagi &#9728;</div>
+              <h3>Dashboard Orang Tua</h3>
+              <div class="parent-stats">
+                <div class="parent-stat"><b>2</b>Anak Terhubung</div>
+                <div class="parent-stat"><b>-</b>Rata-rata Hari Ini</div>
+                <div class="parent-stat"><b>-</b>Streak Terpanjang</div>
+              </div>
+            </div>
+            <div class="parent-content">
+              <div class="child-row">
+                <div class="avatar" style="width:46px;height:46px;border-radius:13px;font-size:20px">M</div>
+                <div>
+                  <b>mhmdfaiz111@gmail.com</b>
+                  <div style="color:var(--muted);font-size:12px;margin-top:4px">mhmdfaiz111@gmail.com</div>
+                </div>
+                <span class="pill">&#128293; 1 hari</span>
+              </div>
+              <div class="card" style="border-radius:0 0 18px 18px;margin-bottom:12px">
+                <div class="progress-card" style="margin:0">
+                  <div class="ring"><span>50%</span></div>
+                  <div>
+                    <div class="progress-title">Progress Hari Ini</div>
+                    <div class="progress-sub">1 dari 2 habit selesai</div>
+                  </div>
+                </div>
+              </div>
+              <p class="section-label">KIRIM PESAN MOTIVASI</p>
+              <div class="message-box">
+                <div class="bubble">&#128591; Ingat ibadahnya!</div>
+                <div class="bubble">&#128218; Jangan lupa belajar ya!</div>
+                <div class="quick-buttons">
+                  <span>&#128170; Semangat hari ini!</span>
+                  <span>&#9728; Kamu hebat!</span>
+                  <span>&#128591; Ingat ibadahnya!</span>
+                </div>
+                <div class="input-row">
+                  <div>Tulis pesan...</div>
+                  <span class="send">&#8250;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Akun pengguna tetap sederhana.</h2>
+          <p>Profil, role, pesan baru, dan tombol keluar dibuat jelas agar halaman akun di website mengikuti rasa aplikasi di screenshot.</p>
+        </div>
+        <article class="phone account-screen" style="height:620px;margin:auto;max-width:360px">
+          <div class="status"><span>19:03</span><span>&#9632; &#9632; &#9632;</span></div>
+          <div class="app-head">
+            <h2 class="app-title" style="color:var(--leaf);margin-bottom:34px">Akun</h2>
+            <div class="profile-row">
+              <div class="avatar">M</div>
+              <div>
+                <small>Akun Pengguna</small>
+                <b>mhmdfaiz111@gmail.com</b>
+              </div>
+            </div>
+          </div>
+          <div class="app-body">
+            <div class="card info-card">
+              <h3>Profil</h3>
+              <div class="info-line"><span>Email:</span><b>mhmdfaiz111@gmail.com</b></div>
+              <div class="info-line"><span>Role:</span><b>Pengguna</b></div>
+            </div>
+            <div class="stat-grid" style="margin-top:14px">
+              <div class="card mini-stat" style="min-height:116px">
+                <div class="emoji" style="margin-bottom:14px">&#10003;</div>
+                <strong style="font-size:34px">2</strong>
+                <p>Habit Aktif</p>
+              </div>
+              <div class="card mini-stat" style="min-height:116px">
+                <div class="emoji" style="margin-bottom:14px">&#9993;</div>
+                <strong style="font-size:34px">8</strong>
+                <p>Pesan Baru</p>
+              </div>
+            </div>
+            <div class="card message-card">
+              <div class="square-icon">&#9993;</div>
+              <div>
+                <b>Pesan Orang Tua</b>
+                <div style="color:var(--muted);margin-top:6px">&#128591; Ingat ibadahnya!</div>
+              </div>
+              <span class="pill">8 baru</span>
+            </div>
+            <a class="button primary" style="width:100%;margin-top:16px;background:var(--forest);color:var(--leaf)" href="#">Keluar</a>
+            <div class="bottom-nav">
+              <div class="nav-item"><span class="nav-icon">&#9635;</span><span>Hari Ini</span></div>
+              <div class="nav-item"><span class="nav-icon">&#9637;</span><span>Statistik</span></div>
+              <div class="nav-item active"><span class="nav-icon">&#9679;</span><span>Akun</span></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-block workflow-section" id="cara-kerja">
+        <div class="section-head">
+          <h2>Dari target kecil jadi kebiasaan harian.</h2>
+          <p>Alur HabitFlow dibuat sederhana supaya anak tidak bingung dan orang tua tetap bisa memberi dukungan tanpa terasa mengawasi berlebihan.</p>
+        </div>
+        <div class="workflow-grid">
+          <article class="workflow-card">
+            <span class="step-badge">01</span>
+            <div class="workflow-icon">&#9997;</div>
+            <h3>Buat habit</h3>
+            <p>Pilih kebiasaan seperti belajar, olahraga, ibadah, atau tambah target pribadi sesuai kebutuhan anak.</p>
+          </article>
+          <article class="workflow-card">
+            <span class="step-badge">02</span>
+            <div class="workflow-icon">&#9989;</div>
+            <h3>Checklist harian</h3>
+            <p>Anak mencentang progres setiap hari, melihat streak, dan tahu habit mana yang belum selesai.</p>
+          </article>
+          <article class="workflow-card">
+            <span class="step-badge">03</span>
+            <div class="workflow-icon">&#128140;</div>
+            <h3>Dukung progres</h3>
+            <p>Orang tua melihat ringkasan, lalu mengirim pesan motivasi singkat yang muncul di akun anak.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block social-proof">
+        <div class="section-head compact">
+          <h2>Terasa ringan untuk anak, tetap jelas untuk orang tua.</h2>
+          <p>Tampilan dibuat fokus ke progres harian, bukan angka yang menekan.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Anak lebih semangat checklist karena progresnya kelihatan langsung."</p>
+            <strong>Orang tua pengguna</strong>
+          </article>
+          <article class="testimonial-card featured">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Dashboard orang tua membantu kasih dukungan tanpa harus menanyakan terus."</p>
+            <strong>Keluarga HabitFlow</strong>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"UI-nya bersih, anak gampang paham mana yang harus dikerjakan."</p>
+            <strong>Pengguna awal</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta" id="download">
+        <div class="download-card">
+          <div>
+            <span class="eyebrow">APK HabitFlow</span>
+            <h2>Siap bikin kebiasaan baik jadi lebih mudah?</h2>
+            <p>Download HabitFlow dan mulai pantau habit harian, statistik, pesan orang tua, dan progres anak dalam satu aplikasi.</p>
+            <div class="download-meta">
+              <span>Gratis</span>
+              <span>Android APK</span>
+              <span>Versi demo</span>
+            </div>
+          </div>
+          <div class="download-action-card">
+            <div class="download-icon">&#8681;</div>
+            <strong>HabitFlow.apk</strong>
+            <small>Siap dicoba di perangkat Android</small>
+            <a class="button primary" href="#">Download APK</a>
+            <a class="button secondary" href="#home">Kembali ke Atas</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>HabitFlow</span>
+    </footer>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
